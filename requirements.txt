@@ -1,0 +1,1 @@
+langchain, langchain-groq, python-dotenv
